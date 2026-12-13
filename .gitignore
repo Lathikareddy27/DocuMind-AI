@@ -1,0 +1,10 @@
+venv/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated vector database files
+chunks.json
+embeddings.npy
+faiss_index.bin
